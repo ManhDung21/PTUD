@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Product Hub - Futuristic Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="grid-lines"></div>
+        <div class="particles" id="particles"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>AI Product Hub</span>
+            </div>
+            <nav class="nav">
+                <a href="#generator" class="nav-link active" data-section="generator">
+                    <i class="fas fa-wand-magic-sparkles"></i> Generator
+                </a>
+                <a href="#analyzer" class="nav-link" data-section="analyzer">
+                    <i class="fas fa-microscope"></i> Analyzer
+                </a>
+                <a href="#trends" class="nav-link" data-section="trends">
+                    <i class="fas fa-chart-line"></i> Trends
+                </a>
+                <button class="theme-toggle" id="themeToggle" title="Chuyển đổi Dark/Light Mode">
+                    <i class="fas fa-sun"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            
+            <!-- Section 1: Product Description Generator -->
+            <section id="generator" class="section active">
+                <div class="section-header">
+                    <h1 class="section-title">
+                        <i class="fas fa-wand-magic-sparkles"></i>
+                        AI Product Description Generator
+                    </h1>
+                    <p class="section-subtitle">Tạo mô tả sản phẩm chuyên nghiệp bằng AI trong vài giây</p>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Input Panel -->
+                    <div class="panel">
+                        <div class="panel-header">
+                            <i class="fas fa-keyboard"></i>
+                            <h3>Thông Tin Sản Phẩm</h3>
+                        </div>
+                        <div class="panel-body">
+                            <form id="generatorForm">
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-tag"></i> Tên Sản Phẩm
+                                    </label>
+                                    <input type="text" id="productName" placeholder="VD: Áo thun nam basic" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-layer-group"></i> Danh Mục
+                                    </label>
+                                    <select id="productCategory" required>
+                                        <option value="">-- Chọn danh mục --</option>
+                                        <option value="fashion">Thời trang</option>
+                                        <option value="electronics">Điện tử</option>
+                                        <option value="home">Gia dụng</option>
+                                        <option value="beauty">Làm đẹp</option>
+                                        <option value="sports">Thể thao</option>
+                                        <option value="food">Thực phẩm</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-dollar-sign"></i> Giá (VNĐ)
+                                    </label>
+                                    <input type="number" id="productPrice" placeholder="VD: 199000" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-list-check"></i> Đặc Điểm (mỗi dòng 1 đặc điểm)
+                                    </label>
+                                    <textarea id="productFeatures" rows="4" placeholder="VD:&#10;Chất liệu cotton 100%&#10;Form regular fit&#10;Màu sắc đa dạng"></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-sparkles"></i>
+                                    <span>Tạo Mô Tả AI</span>
+                                    <div class="btn-glow"></div>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Output Panel -->
+                    <div class="panel">
+                        <div class="panel-header">
+                            <i class="fas fa-file-lines"></i>
+                            <h3>Kết Quả</h3>
+                        </div>
+                        <div class="panel-body">
+                            <div id="generatorOutput" class="output-box">
+                                <div class="output-placeholder">
+                                    <i class="fas fa-robot"></i>
+                                    <p>Nhập thông tin và nhấn "Tạo Mô Tả AI"</p>
+                                </div>
+                            </div>
+                            <div class="output-actions" style="display: none;">
+                                <button class="btn btn-secondary" onclick="copyToClipboard('generatorOutput')">
+                                    <i class="fas fa-copy"></i> Copy
+                                </button>
+                                <button class="btn btn-secondary" onclick="downloadText('generatorOutput')">
+                                    <i class="fas fa-download"></i> Download
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 2: Quality Analyzer -->
+            <section id="analyzer" class="section">
+                <div class="section-header">
+                    <h1 class="section-title">
+                        <i class="fas fa-microscope"></i>
+                        AI Quality Analyzer
+                    </h1>
+                    <p class="section-subtitle">Phân tích chất lượng sản phẩm qua hình ảnh bằng Vision AI</p>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Input Panel -->
+                    <div class="panel">
+                        <div class="panel-header">
+                            <i class="fas fa-upload"></i>
+                            <h3>Upload Hình Ảnh</h3>
+                        </div>
+                        <div class="panel-body">
+                            <form id="analyzerForm">
+                                <div class="upload-area" id="uploadArea">
+                                    <input type="file" id="imageUpload" accept="image/*" hidden>
+                                    <div class="upload-placeholder">
+                                        <i class="fas fa-cloud-arrow-up"></i>
+                                        <p>Kéo thả hoặc click để upload ảnh</p>
+                                        <span>JPG, PNG, WEBP (Max 10MB)</span>
+                                    </div>
+                                    <div class="upload-preview" style="display: none;">
+                                        <img id="previewImage" src="" alt="Preview">
+                                        <button type="button" class="btn-remove" onclick="removeImage()">
+                                            <i class="fas fa-times"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-tag"></i> ID Sản Phẩm (tùy chọn)
+                                    </label>
+                                    <input type="text" id="analyzeProductId" placeholder="VD: 1">
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-magnifying-glass-chart"></i>
+                                    <span>Phân Tích Chất Lượng</span>
+                                    <div class="btn-glow"></div>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Output Panel -->
+                    <div class="panel">
+                        <div class="panel-header">
+                            <i class="fas fa-chart-pie"></i>
+                            <h3>Kết Quả Phân Tích</h3>
+                        </div>
+                        <div class="panel-body">
+                            <div id="analyzerOutput" class="output-box">
+                                <div class="output-placeholder">
+                                    <i class="fas fa-microscope"></i>
+                                    <p>Upload ảnh và nhấn "Phân Tích Chất Lượng"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Section 3: Trend Crawler -->
+            <section id="trends" class="section">
+                <div class="section-header">
+                    <h1 class="section-title">
+                        <i class="fas fa-chart-line"></i>
+                        Trend Crawler
+                    </h1>
+                    <p class="section-subtitle">Tìm kiếm xu hướng hot trên TikTok & Facebook</p>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Input Panel -->
+                    <div class="panel">
+                        <div class="panel-header">
+                            <i class="fas fa-magnifying-glass"></i>
+                            <h3>Tìm Kiếm Xu Hướng</h3>
+                        </div>
+                        <div class="panel-body">
+                            <form id="trendForm">
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-hashtag"></i> Từ Khóa
+                                    </label>
+                                    <input type="text" id="trendKeyword" placeholder="VD: áo thun oversized" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>
+                                        <i class="fas fa-globe"></i> Nền Tảng
+                                    </label>
+                                    <div class="platform-selector">
+                                        <button type="button" class="platform-btn active" data-platform="tiktok">
+                                            <i class="fab fa-tiktok"></i>
+                                            TikTok
+                                        </button>
+                                        <button type="button" class="platform-btn" data-platform="facebook">
+                                            <i class="fab fa-facebook"></i>
+                                            Facebook
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Tìm Xu Hướng</span>
+                                    <div class="btn-glow"></div>
+                                </button>
+                            </form>
+
+                            <div class="divider"></div>
+
+                            <div class="quick-actions">
+                                <h4><i class="fas fa-bolt"></i> Xem Tất Cả Trends</h4>
+                                <button class="btn btn-secondary" onclick="getAllTrends()">
+                                    <i class="fas fa-list"></i> Load All Trends
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Output Panel -->
+                    <div class="panel">
+                        <div class="panel-header">
+                            <i class="fas fa-fire"></i>
+                            <h3>Xu Hướng Hot</h3>
+                        </div>
+                        <div class="panel-body">
+                            <div id="trendOutput" class="output-box">
+                                <div class="output-placeholder">
+                                    <i class="fas fa-chart-line"></i>
+                                    <p>Nhập từ khóa và chọn nền tảng để tìm kiếm</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Loading Overlay -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>AI đang xử lý...</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>

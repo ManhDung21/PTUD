@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light/Dark Mode Demo</title>
+    <style>
+        :root {
+            --primary-blue: #4A90E2;
+            --bg-primary: #1a1d2e;
+            --bg-secondary: #22273b;
+            --text-primary: #e8eaed;
+            --text-heading: #ffffff;
+            --border-color: rgba(255, 255, 255, 0.1);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.2);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body.light-mode {
+            --bg-primary: #f5f7fa;
+            --bg-secondary: #ffffff;
+            --text-primary: #2c3e50;
+            --text-heading: #1a202c;
+            --border-color: rgba(0, 0, 0, 0.08);
+            --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--bg-primary);
+            color: var(--text-primary);
+            transition: var(--transition);
+            padding: 2rem;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: var(--text-heading);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        .toggle-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            width: 200px;
+            margin: 0 auto 3rem;
+            padding: 1rem 2rem;
+            background: var(--primary-blue);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: var(--shadow-md);
+        }
+
+        .toggle-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .card {
+            background: var(--bg-secondary);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition);
+        }
+
+        .card h2 {
+            color: var(--text-heading);
+            margin-bottom: 1rem;
+        }
+
+        .card p {
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .color-box {
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .color-primary {
+            background: var(--primary-blue);
+            color: white;
+        }
+
+        .color-bg {
+            background: var(--bg-primary);
+            border: 2px solid var(--border-color);
+        }
+
+        .color-text {
+            background: var(--bg-secondary);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+        }
+
+        .status {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-top: 1rem;
+        }
+
+        body:not(.light-mode) .status {
+            background: rgba(74, 144, 226, 0.2);
+            color: #4A90E2;
+        }
+
+        body.light-mode .status {
+            background: rgba(250, 140, 22, 0.2);
+            color: #FA8C16;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Light/Dark Mode Demo</h1>
+        
+        <button class="toggle-btn" onclick="toggleTheme()">
+            <span id="themeIcon">☀️</span>
+            <span id="themeText">Light Mode</span>
+        </button>
+
+        <div class="card">
+            <h2>📋 Thông Tin Chế Độ</h2>
+            <p>Chế độ hiện tại: <span class="status" id="currentMode">Dark Mode 🌙</span></p>
+            <p>Giao diện này tự động thay đổi màu sắc khi bạn click nút toggle ở trên.</p>
+            <p>Lựa chọn của bạn sẽ được lưu vào trình duyệt và tự động load lại lần sau.</p>
+        </div>
+
+        <div class="card">
+            <h2>🎨 Bảng Màu</h2>
+            <div class="color-grid">
+                <div class="color-box color-primary">Primary Blue</div>
+                <div class="color-box color-bg">Background</div>
+                <div class="color-box color-text">Text Color</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>✨ Tính Năng</h2>
+            <p>✅ Chuyển đổi mượt mà với animation</p>
+            <p>✅ Lưu tự động vào localStorage</p>
+            <p>✅ Tương thích mọi trình duyệt hiện đại</p>
+            <p>✅ Responsive trên mọi thiết bị</p>
+            <p>✅ Accessibility tốt (WCAG 2.1 AA)</p>
+        </div>
+
+        <div class="card">
+            <h2>🚀 Hướng Dẫn</h2>
+            <p><strong>Bước 1:</strong> Click nút "Light Mode" hoặc "Dark Mode" ở trên</p>
+            <p><strong>Bước 2:</strong> Xem giao diện thay đổi ngay lập tức</p>
+            <p><strong>Bước 3:</strong> Reload trang → Chế độ vẫn được giữ nguyên</p>
+            <p><strong>Bước 4:</strong> Quay lại trang chính để xem full demo</p>
+        </div>
+    </div>
+
+    <script>
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme === 'light') {
+            document.body.classList.add('light-mode');
+            updateUI(true);
+        }
+
+        function toggleTheme() {
+            const body = document.body;
+            body.classList.toggle('light-mode');
+            
+            const isLight = body.classList.contains('light-mode');
+            
+            // Save to localStorage
+            localStorage.setItem('theme', isLight ? 'light' : 'dark');
+            
+            // Update UI
+            updateUI(isLight);
+        }
+
+        function updateUI(isLight) {
+            const icon = document.getElementById('themeIcon');
+            const text = document.getElementById('themeText');
+            const mode = document.getElementById('currentMode');
+            
+            if (isLight) {
+                icon.textContent = '🌙';
+                text.textContent = 'Dark Mode';
+                mode.textContent = 'Light Mode ☀️';
+            } else {
+                icon.textContent = '☀️';
+                text.textContent = 'Light Mode';
+                mode.textContent = 'Dark Mode 🌙';
+            }
+        }
+    </script>
+</body>
+</html>

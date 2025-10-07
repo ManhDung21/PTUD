@@ -1,0 +1,438 @@
+[
+  {
+    "product": {
+      "name": "Áo thun nam cổ tròn basic",
+      "category": "Áo thun",
+      "brand": "Coolmate",
+      "price": 199000,
+      "attributes": {
+        "color": [
+          "Đen",
+          "Trắng",
+          "Xám",
+          "Navy"
+        ],
+        "size": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "Cotton 100%",
+        "style": "Basic",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "description": {
+      "title": "Áo thun nam cổ tròn basic - Áo thun thời trang cao cấp",
+      "shortDescription": "Áo thun nam cổ tròn basic là mẫu áo thun Basic với chất liệu Cotton 100, thiết kế đơn giản nhưng tinh tế.",
+      "fullDescription": "Áo thun nam cổ tròn basic mang đến sự thoải mái tối đa với chất liệu Cotton 100 thoáng mát. Thiết kế cổ tròn basic phù hợp cho nhiều dịp, từ đi chơi đến công sở. Màu sắc Đen, Trắng, Xám, Navy dễ phối đồ. Kích thước từ S đến XXL đáp ứng nhu cầu của nhiều khách hàng. Sản phẩm đang theo xu hướng streetwear, minimalist, oversize. Giá chỉ 199.000 VNĐ.",
+      "seoKeywords": [
+        "áo thun",
+        "thời trang",
+        "cotton",
+        "thoáng mát",
+        "cổ tròn",
+        "basic",
+        "streetwear",
+        "minimalist",
+        "oversize"
+      ],
+      "suggestedCategory": "Áo thun",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Áo thun nữ tay lỡ họa tiết",
+      "category": "Áo thun",
+      "brand": "Canifa",
+      "price": 259000,
+      "attributes": {
+        "color": [
+          "Hồng",
+          "Xanh dương",
+          "Trắng"
+        ],
+        "size": [
+          "S",
+          "M",
+          "L"
+        ],
+        "material": "Cotton pha",
+        "style": "Oversize",
+        "pattern": "Họa tiết",
+        "season": "Hạ"
+      }
+    },
+    "description": {
+      "title": "Áo thun nữ tay lỡ họa tiết - Áo thun thời trang cao cấp",
+      "shortDescription": "Áo thun nữ tay lỡ họa tiết là mẫu áo thun Oversize với chất liệu Cotton pha, thiết kế đơn giản nhưng tinh tế.",
+      "fullDescription": "Áo thun nữ tay lỡ họa tiết mang đến sự thoải mái tối đa với chất liệu Cotton pha thoáng mát. Thiết kế cổ tròn basic phù hợp cho nhiều dịp, từ đi chơi đến công sở. Màu sắc Hồng, Xanh dương, Trắng dễ phối đồ. Kích thước từ S đến XXL đáp ứng nhu cầu của nhiều khách hàng. Sản phẩm đang theo xu hướng streetwear, minimalist, oversize. Giá chỉ 259.000 VNĐ.",
+      "seoKeywords": [
+        "áo thun",
+        "thời trang",
+        "cotton",
+        "thoáng mát",
+        "cổ tròn",
+        "basic",
+        "streetwear",
+        "minimalist",
+        "oversize"
+      ],
+      "suggestedCategory": "Áo thun",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Áo sơ mi nam công sở",
+      "category": "Áo sơ mi",
+      "brand": "Việt Tiến",
+      "price": 450000,
+      "attributes": {
+        "color": [
+          "Trắng",
+          "Xanh dương",
+          "Xám"
+        ],
+        "size": [
+          "M",
+          "L",
+          "XL"
+        ],
+        "material": "Cotton",
+        "style": "Công sở",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "description": {
+      "title": "Áo sơ mi nam công sở - Áo sơ mi công sở chất lượng",
+      "shortDescription": "Áo sơ mi nam công sở là mẫu áo sơ mi Công sở với form dáng slim fit, mang đến vẻ ngoài chuyên nghiệp và lịch lãm.",
+      "fullDescription": "Áo sơ mi nam công sở được làm từ chất liệu Cotton cao cấp, mang lại cảm giác mềm mại và thoáng khí. Thiết kế cổ bẻ lịch sự, tay dài có thể cuộn lên khi cần. Màu sắc Trắng, Xanh dương, Xám phù hợp cho môi trường văn phòng. Có thể giặt máy, dễ chịu và bền màu. Sản phẩm đang theo xu hướng office, formal, casual. Giá chỉ 450.000 VNĐ.",
+      "seoKeywords": [
+        "áo sơ mi",
+        "công sở",
+        "chuyên nghiệp",
+        "cotton pha",
+        "tay dài",
+        "lịch lãm",
+        "office",
+        "formal",
+        "casual"
+      ],
+      "suggestedCategory": "Áo sơ mi",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Quần jean nam slim fit",
+      "category": "Quần jean",
+      "brand": "Levi's",
+      "price": 890000,
+      "attributes": {
+        "color": [
+          "Xanh đậm",
+          "Xanh nhạt",
+          "Đen"
+        ],
+        "size": [
+          "29",
+          "30",
+          "31",
+          "32",
+          "33"
+        ],
+        "material": "Denim",
+        "style": "Slim fit",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "description": {
+      "title": "Quần jean nam slim fit - Quần jean slim fit cao cấp",
+      "shortDescription": "Quần jean nam slim fit là mẫu quần jean slim fit với chất liệu denim Denim, mang đến vẻ ngoài mạnh mẽ và thời trang.",
+      "fullDescription": "Quần jean nam slim fit được sản xuất từ chất liệu denim Denim bền bỉ, không bai xù sau nhiều lần giặt. Thiết kế slim fit ôm sát vừa vặn, phù hợp với nhiều body type. Màu sắc Xanh đậm, Xanh nhạt, Đen classic. Có nhiều size từ 28-36, đáp ứng nhu cầu của cả nam và nữ. Sản phẩm đang theo xu hướng denim, slimfit, vintage. Giá chỉ 890.000 VNĐ.",
+      "seoKeywords": [
+        "quần jean",
+        "denim",
+        "slim fit",
+        "bền bỉ",
+        "thời trang",
+        "co giãn",
+        "denim",
+        "slimfit",
+        "vintage"
+      ],
+      "suggestedCategory": "Quần jean",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Váy maxi hoa nhí",
+      "category": "Váy",
+      "brand": "Local Brand",
+      "price": 650000,
+      "attributes": {
+        "color": [
+          "Đỏ",
+          "Xanh dương",
+          "Hồng"
+        ],
+        "size": [
+          "S",
+          "M",
+          "L"
+        ],
+        "material": "Cotton",
+        "style": "Maxi",
+        "pattern": "Hoa nhí",
+        "season": "Xuân"
+      }
+    },
+    "description": {
+      "title": "Váy maxi hoa nhí - Váy Maxi nữ tính",
+      "shortDescription": "Váy maxi hoa nhí là mẫu váy Maxi với chất liệu Cotton, tôn vinh vẻ đẹp quyến rũ của phái đẹp.",
+      "fullDescription": "Váy maxi hoa nhí được thiết kế tinh tế với chất liệu Cotton nhẹ nhàng, bay bổng. Form dáng A-line tôn dáng, phù hợp cho các dịp đặc biệt. Màu sắc Đỏ, Xanh dương, Hồng nổi bật. Kích thước từ S đến XL, dễ chịu khi mặc cả ngày. Sản phẩm đang theo xu hướng bohemian, maxi, flowy. Giá chỉ 650.000 VNĐ.",
+      "seoKeywords": [
+        "váy",
+        "nữ tính",
+        "thời trang",
+        "voan",
+        "bay bổng",
+        "quyến rũ",
+        "bohemian",
+        "maxi",
+        "flowy"
+      ],
+      "suggestedCategory": "Váy",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Giày sneaker nam chạy bộ",
+      "category": "Giày thể thao",
+      "brand": "Nike",
+      "price": 2200000,
+      "attributes": {
+        "color": [
+          "Trắng",
+          "Đen",
+          "Xanh dương"
+        ],
+        "size": [
+          "39",
+          "40",
+          "41",
+          "42",
+          "43"
+        ],
+        "material": "Mesh + Rubber",
+        "style": "Running",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "description": {
+      "title": "Giày sneaker nam chạy bộ - Giày sneaker Running chất lượng",
+      "shortDescription": "Giày sneaker nam chạy bộ là mẫu giày sneaker Running với thiết kế hiện đại, mang đến sự thoải mái và phong cách cho mỗi bước đi.",
+      "fullDescription": "Giày sneaker nam chạy bộ được làm từ chất liệu Mesh  Rubber cao cấp, êm ái và bền bỉ. Đế giày EVA nhẹ nhàng, thoáng khí. Thiết kế Running phù hợp cho đi chơi, tập gym hay đi làm. Màu sắc Trắng, Đen, Xanh dương dễ phối đồ. Size từ 35-45. Sản phẩm đang theo xu hướng sneakers, running, lifestyle. Giá chỉ 2.200.000 VNĐ.",
+      "seoKeywords": [
+        "giày sneaker",
+        "thời trang",
+        "thoáng khí",
+        "da tổng hợp",
+        "đế EVA",
+        "phong cách",
+        "sneakers",
+        "running",
+        "lifestyle"
+      ],
+      "suggestedCategory": "Giày thể thao",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Túi xách da nữ mini",
+      "category": "Túi xách",
+      "brand": "Gucci",
+      "price": 8500000,
+      "attributes": {
+        "color": [
+          "Đen",
+          "Nâu",
+          "Đỏ"
+        ],
+        "size": [
+          "Mini"
+        ],
+        "material": "Da thật",
+        "style": "Crossbody",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "description": {
+      "title": "Túi xách da nữ mini - Túi xách Crossbody cao cấp",
+      "shortDescription": "Túi xách da nữ mini là mẫu túi xách Crossbody với chất liệu Da thật, mang đến sự sang trọng và tiện dụng.",
+      "fullDescription": "Túi xách da nữ mini được chế tác từ chất liệu Da thật cao cấp, bền đẹp theo thời gian. Thiết kế Crossbody với nhiều ngăn chứa tiện lợi. Quai đeo dài thoải mái, phù hợp cho đi làm hoặc dạo phố. Màu sắc Đen, Nâu, Đỏ dễ phối. Dung tích vừa phải chứa vừa đủ đồ dùng cá nhân. Sản phẩm đang theo xu hướng minimalist, luxury, crossbody. Giá chỉ 8.500.000 VNĐ.",
+      "seoKeywords": [
+        "túi xách",
+        "da thật",
+        "sang trọng",
+        "thời trang",
+        "nhiều ngăn",
+        "bền đẹp",
+        "minimalist",
+        "luxury",
+        "crossbody"
+      ],
+      "suggestedCategory": "Túi xách",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  },
+  {
+    "product": {
+      "name": "Mũ baseball unisex",
+      "category": "Mũ",
+      "brand": "New Era",
+      "price": 450000,
+      "attributes": {
+        "color": [
+          "Đen",
+          "Trắng",
+          "Navy"
+        ],
+        "size": [
+          "M",
+          "L"
+        ],
+        "material": "Cotton",
+        "style": "Baseball cap",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "description": {
+      "title": "Mũ baseball unisex - Mũ Baseball cap unisex",
+      "shortDescription": "Mũ baseball unisex là mẫu mũ Baseball cap với thiết kế năng động, bảo vệ đầu hiệu quả khỏi nắng mưa.",
+      "fullDescription": "Mũ baseball unisex được làm từ chất liệu Cotton thoáng mát, co giãn tốt. Thiết kế Baseball cap với logo nổi bật, phù hợp cho cả nam và nữ. Viền mũ cứng bảo vệ mắt khỏi ánh nắng. Màu sắc Đen, Trắng, Navy dễ phối đồ. Size adjustable, một size cho tất cả. Sản phẩm đang theo xu hướng baseball, bucket, streetwear. Giá chỉ 450.000 VNĐ.",
+      "seoKeywords": [
+        "mũ",
+        "baseball",
+        "thoáng mát",
+        "bảo vệ",
+        "unisex",
+        "năng động",
+        "baseball",
+        "bucket",
+        "streetwear"
+      ],
+      "suggestedCategory": "Mũ",
+      "quality": {
+        "score": 85,
+        "readability": 10,
+        "seoScore": 20,
+        "uniqueness": 85
+      },
+      "generationParams": {
+        "model": "Qwen/Qwen2-7B-Instruct",
+        "temperature": 0.8,
+        "maxLength": 1000,
+        "language": "vi"
+      }
+    },
+    "success": true
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "product": {
+      "name": "Áo thun nam cổ tròn basic",
+      "category": "Áo thun",
+      "brand": "Coolmate",
+      "price": 199000,
+      "attributes": {
+        "color": [
+          "Đen",
+          "Trắng",
+          "Xám",
+          "Navy"
+        ],
+        "size": [
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL"
+        ],
+        "material": "Cotton 100%",
+        "style": "Basic",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Áo thun nữ tay lỡ họa tiết",
+      "category": "Áo thun",
+      "brand": "Canifa",
+      "price": 259000,
+      "attributes": {
+        "color": [
+          "Hồng",
+          "Xanh dương",
+          "Trắng"
+        ],
+        "size": [
+          "S",
+          "M",
+          "L"
+        ],
+        "material": "Cotton pha",
+        "style": "Oversize",
+        "pattern": "Họa tiết",
+        "season": "Hạ"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Áo sơ mi nam công sở",
+      "category": "Áo sơ mi",
+      "brand": "Việt Tiến",
+      "price": 450000,
+      "attributes": {
+        "color": [
+          "Trắng",
+          "Xanh dương",
+          "Xám"
+        ],
+        "size": [
+          "M",
+          "L",
+          "XL"
+        ],
+        "material": "Cotton",
+        "style": "Công sở",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Quần jean nam slim fit",
+      "category": "Quần jean",
+      "brand": "Levi's",
+      "price": 890000,
+      "attributes": {
+        "color": [
+          "Xanh đậm",
+          "Xanh nhạt",
+          "Đen"
+        ],
+        "size": [
+          "29",
+          "30",
+          "31",
+          "32",
+          "33"
+        ],
+        "material": "Denim",
+        "style": "Slim fit",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Váy maxi hoa nhí",
+      "category": "Váy",
+      "brand": "Local Brand",
+      "price": 650000,
+      "attributes": {
+        "color": [
+          "Đỏ",
+          "Xanh dương",
+          "Hồng"
+        ],
+        "size": [
+          "S",
+          "M",
+          "L"
+        ],
+        "material": "Cotton",
+        "style": "Maxi",
+        "pattern": "Hoa nhí",
+        "season": "Xuân"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Giày sneaker nam chạy bộ",
+      "category": "Giày thể thao",
+      "brand": "Nike",
+      "price": 2200000,
+      "attributes": {
+        "color": [
+          "Trắng",
+          "Đen",
+          "Xanh dương"
+        ],
+        "size": [
+          "39",
+          "40",
+          "41",
+          "42",
+          "43"
+        ],
+        "material": "Mesh + Rubber",
+        "style": "Running",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Túi xách da nữ mini",
+      "category": "Túi xách",
+      "brand": "Gucci",
+      "price": 8500000,
+      "attributes": {
+        "color": [
+          "Đen",
+          "Nâu",
+          "Đỏ"
+        ],
+        "size": [
+          "Mini"
+        ],
+        "material": "Da thật",
+        "style": "Crossbody",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  },
+  {
+    "product": {
+      "name": "Mũ baseball unisex",
+      "category": "Mũ",
+      "brand": "New Era",
+      "price": 450000,
+      "attributes": {
+        "color": [
+          "Đen",
+          "Trắng",
+          "Navy"
+        ],
+        "size": [
+          "M",
+          "L"
+        ],
+        "material": "Cotton",
+        "style": "Baseball cap",
+        "pattern": "Trơn",
+        "season": "Cả năm"
+      }
+    },
+    "error": "No AI service configured",
+    "success": false
+  }
+]
